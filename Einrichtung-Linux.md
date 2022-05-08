@@ -35,6 +35,9 @@ Hier wird die Einrichtung für Linux beschrieben. MySpeed lässt sich über vers
    `NODE_ENV=production node server` startest. Ist das getan, kannst du in deinem Browser die Seite http://IP-VON-DEINEM-GERÄT:5216/ aufrufen. Ersetze 
    hier allerdings noch die IP deines Servers 😅
 
+## MySpeed vom Source-Code installieren
+- Kommt bald
+
 ## MySpeed 24/7 installieren
 Die Installation als Systemdienst ist gar nicht mal so schwer. In diesem Fall nutzen wir `systemd`, weil es direkt in den meisten Linux-Distributionen integriert ist.
 1. Erstelle eine Datei mit dem Namen `myspeed.service` unter `/etc/systemd/system`  

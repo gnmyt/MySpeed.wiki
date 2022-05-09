@@ -2,10 +2,10 @@
 
 - [[Home]]
 
-## Einrichtung
+## Einrichtung unter ...
 
-- [[Einrichtung-Linux]]
-- [[Einrichtung-Windows]]
+- [... Linux](Einrichtung-Linux)
+- [... Windows](Einrichtung-Windows)
 
 ## [[Fehlerbehebung]]
 

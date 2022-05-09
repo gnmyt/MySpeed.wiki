@@ -25,3 +25,22 @@ Hier wird die Einrichtung für Windows beschrieben.
    Ist das allerdings nicht der Fall, sieh dir unseren Guide zur [[Fehlerbehebung]] an, um deine Probleme zu beheben.  
    Du kannst nun MySpeed mit dem Befehl `$env:NODE_ENV="production"; node server` in deiner Powershell starten.
 
+## Automatisches hochfahren mithilfe von Autostart-Ordner in Windows
+
+1. Öffne den Autostart-Ordner in Windows  
+   Drücke auf deiner Tastatur die beiden Tasten `Windows` + `R` gleichzeitig, bis ein Ausführen-Dialog erscheint. Gib dort dann `%USERPROFILE%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup` ein und drücke `Enter`.
+
+2. Erstellen der Autostart-Datei  
+   Stelle zuerst sicher, dass du die [Dateinamenerweiterungen aktiv hast](https://support.microsoft.com/de-de/windows/allgemeine-dateierweiterungen-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01). Ist das getan. Erstelle mit `Rechtsklick` > `Neu` > `Textdokument` ein neues Dokument.  
+   Drücke dann `STRG` + `A` und schreibe als Dateinamen "MySpeed.bat". Drücke dann 2 mal `Enter`  
+
+3. Erstellen des Inhalts  
+   Mache einen Rechtsklick und wähle `Bearbeiten`. Füge dort dann den Code von unten ein und passe deinen Installationsort an.
+   ```
+   @echo off
+   cd "C:\Users\Benutzer\Desktop\MySpeed"
+   set NODE_ENV=production
+   node server
+   ```
+
+4. Hat alles funktioniert, sollte MySpeed nun automatisch beim Start des Systems ebenfalls hochfahren.

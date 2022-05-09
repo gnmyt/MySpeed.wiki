@@ -5,6 +5,7 @@
 ## Einrichtung
 
 - [[Einrichtung-Linux]]
+- [[Einrichtung-Windows]]
 
 ## [[Fehlerbehebung]]
 

@@ -28,7 +28,7 @@ Hier wird die Einrichtung für Linux beschrieben. MySpeed lässt sich über vers
 
 6. Überprüfe, ob alle Abhängigkeiten installiert wurden.  
    Führe zum Schluss `npm install` aus. Wenn kein Fehler auftritt hast du MySpeed erfolgreich installiert! Glückwunsch. :)  
-   Sollte dennoch ein Fehler auftreten, schau dir mal unseren Guide zur Fehlerbehebung an.
+   Sollte dennoch ein Fehler auftreten, schau dir mal unseren Guide zur [[Fehlerbehebung]] an.
 
 7. Starte den Server  
    Nun, es gibt viele Möglichkeiten, deinen MySpeed-Server 24/7 laufen zu lassen. Um ihn lediglich einfach mal zu testen, reicht es aber, wenn du ihn mit 

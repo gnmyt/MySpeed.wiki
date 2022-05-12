@@ -53,9 +53,11 @@ Die Installation als Systemdienst ist gar nicht mal so schwer. In diesem Fall nu
    Type=simple
    ExecStart=/usr/bin/node server
    Restart=always
-   User=root # <- Es wird stark empfohlen, einen eigenen Nutzer hier zu erstellen
+   # \/ Es wird stark empfohlen, einen eigenen Nutzer hier zu erstellen
+   User=root
    Environment=NODE_ENV=production
-   WorkingDirectory=/opt/myspeed # <- Gib hier deinen Installationsort an
+   # \/ Gib hier deinen Installationsort an
+   WorkingDirectory=/opt/myspeed 
 
    [Install]
    WantedBy=multi-user.target

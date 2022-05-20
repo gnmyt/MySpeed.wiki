@@ -9,7 +9,7 @@ Hier wird die Einrichtung für Linux beschrieben. MySpeed lässt sich über vers
 
 ## Automatische Installation der Development-Version  
 Die Entwicklungsversion wird alle neuen Features beinhalten, kann allerdings Bugs verursachen.  
-`curl -sSL https://raw.githubusercontent.com/gnmyt/myspeed/development/install.sh | bash -- --beta`
+`curl -sSL https://raw.githubusercontent.com/gnmyt/myspeed/development/install.sh | bash -s -- --beta`
 
 ## Manuelle Installation
 1. Installiere alle notwendigen Pakete, um das Projekt zu installieren:  

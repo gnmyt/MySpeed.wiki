@@ -1,7 +1,7 @@
 ## Einleitung
 
 - [[Home]]
-- [[Q&A]]
+- [[FAQ]]
 
 ## Einrichtung unter ...
 

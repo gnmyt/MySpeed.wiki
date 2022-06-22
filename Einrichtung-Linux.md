@@ -11,6 +11,12 @@ Hier wird die Einrichtung für Linux beschrieben. MySpeed lässt sich über vers
 Die Entwicklungsversion wird alle neuen Features beinhalten, kann allerdings Bugs verursachen.  
 `curl -sSL https://raw.githubusercontent.com/gnmyt/myspeed/development/install.sh | bash -s -- --beta`
 
+## Automatischer Deinstallationsprozess
+Keine Lust mehr? Du kannst MySpeed ganz einfach wieder entfernen:  
+1. Ich möchte meine Konfigurationen und Speedtests behalten  
+  `curl -sSL https://raw.githubusercontent.com/gnmyt/myspeed/release/uninstall.sh | bash -s -- --keep-data`
+2. Ich möchte alles löschen  
+    `curl -sSL https://raw.githubusercontent.com/gnmyt/myspeed/release/uninstall.sh | bash`
 ## Manuelle Installation
 1. Installiere alle notwendigen Pakete, um das Projekt zu installieren:  
    `sudo apt-get install wget curl unzip -y`
